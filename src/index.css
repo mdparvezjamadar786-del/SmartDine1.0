@@ -1,0 +1,85 @@
+:root {
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Neo-Luxury Dark Theme Palette */
+  --bg-dark-base: #0B0F19; /* Midnight Blue Base */
+  --bg-dark-surface: #121826; /* Deep Navy Surface */
+  --bg-dark-card: #1A2235; /* Raised Navy Card */
+
+  --text-primary: #F8FAFC; /* Crisp White */
+  --text-secondary: #94A3B8; /* Slate Gray */
+  --text-muted: #64748B; /* Muted Blue-Gray */
+
+  --accent-primary: #D4AF37; /* Rich Gold/Champagne */
+  --accent-secondary: #F2E3C6; /* Light Champagne */
+  --accent-tertiary: #00F0FF; /* Cyber Cyan highlight */
+
+  --border-light: rgba(255, 255, 255, 0.05); /* Very subtle border */
+  --border-glow: rgba(212, 175, 55, 0.25); /* Gold shadow/glow */
+  --shadow-deep: 0 20px 40px rgba(0, 0, 0, 0.5); /* Deep structural shadow */
+
+  color: var(--text-primary);
+  background-color: var(--bg-dark-base);
+
+  /* Legacy overrides to ensure compatibility where old vars are used */
+  --primary: var(--accent-primary);
+  --secondary: var(--bg-dark-card);
+  --accent: var(--accent-secondary);
+}
+
+a {
+  font-weight: 500;
+  color: var(--accent-primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a:hover {
+  color: var(--accent-secondary);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-dark-base);
+  color: var(--text-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-primary);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 10px;
+  border: none;
+  padding: 10px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: var(--accent-primary);
+  color: #111;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: var(--accent-secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px var(--border-glow);
+}
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
